@@ -1,73 +1,100 @@
-# React + TypeScript + Vite
+Masinga Interlocking Blocks
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+https://dmfku3f7xxam6.ok.kimi.link
+https://react.dev
+https://vitejs.dev
+https://tailwindcss.com
+A professional website for Masinga Interlocking Blocks - a vertically integrated construction materials and building solutions company based in Masinga, Machakos County, Kenya.
 
-Currently, two official plugins are available:
+🌐 Live Website
+View Live Site
+✨ Features
+Dark Rustic Design - Elegant black and gold color scheme with earthy tones
+3D Scroll Animations - GSAP-powered pinned sections with smooth transitions
+Responsive Layout - Works perfectly on desktop, tablet, and mobile
+Modern Tech Stack - React + TypeScript + Vite + Tailwind CSS
+AI-Generated Images - Custom visuals showcasing blocks and buildings
+Contact Form - Ready for customer inquiries
+🏗️ Services Offered
+Table
+Package Description Price
+Materials Only Supply blocks only KSh 45/block
+Shell Build Foundation to roof KSh 4,200/sqm
+Turnkey Solution Complete build + finishes KSh 8,500/sqm
+🛠️ Tech Stack
+Framework: React 18
+Language: TypeScript
+Build Tool: Vite
+Styling: Tailwind CSS
+UI Components: shadcn/ui
+Animations: GSAP + ScrollTrigger
+Icons: Lucide React
+🚀 Getting Started
+Prerequisites
+Node.js 20+
+npm or yarn
+Installation
+bash
+Copy
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Clone the repository
 
-## React Compiler
+git clone https://github.com/B-Lubanga/masinga-interlocking-blocks.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Navigate to project
 
-## Expanding the ESLint configuration
+cd masinga-interlocking-blocks
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+# Install dependencies
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+npm install
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+# Start development server
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+npm run dev
+Build for Production
+bash
+Copy
+npm run build
+The built files will be in the dist/ directory.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+📁 Project Structure
+plain
+Copy
+├── public/ # Static assets (images)
+│ ├── hero*material_texture.jpg
+│ ├── product_block_detail.jpg
+│ ├── build_site_house.jpg
+│ ├── farm_structure.jpg
+│ └── gallery*\*.jpg
+├── src/
+│ ├── components/ui/ # shadcn/ui components
+│ ├── App.tsx # Main application
+│ ├── App.css # App styles
+│ ├── index.css # Global styles
+│ └── main.tsx # Entry point
+├── index.html # HTML template
+├── package.json # Dependencies
+├── tailwind.config.js # Tailwind config
+└── vite.config.ts # Vite config
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🎨 Design System
+Colors
+Background: #0B0B0C (near-black)
+Gold Accent: #C69B3C (antique gold)
+Text Primary: #F4F1EA (warm off-white)
+Text Secondary: #B8B2A6 (muted warm gray)
+Typography
+Headings: Montserrat (800-900 weight)
+Body: Inter (400-500 weight)
+Labels: IBM Plex Mono
+📝 Sections
+Hero - Split-screen introduction with animated entrance
+Product Showcase - Block specifications and features
+Build Services - Construction service offerings
+Farm & Structures - Agricultural building solutions
+Process - 4-step production workflow
+Gallery - Project showcase with masonry layout
+Testimonials - Customer reviews
+Pricing - Three-tier package options
+Contact - Inquiry form and contact details
